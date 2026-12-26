@@ -9,4 +9,8 @@ Combined from the user's supplied/saved projects:
 - Endless_Dungeoneer_Combat.zip: endless exploration model, female_player,
   monster01 and monster2 sheets, melee, frost, healing and experience concepts.
 - level5.webp: supplied by the user for the garden terrain.
+- We obtained most artwork from OpenGameArt.org.
+- https://opengameart.org/content/antifareas-rpg-sprite-set-1-enlarged-w-transparent-background
+- from Antifarea's RPG sprite set 1, enlarged w/ transparent background
+
 
